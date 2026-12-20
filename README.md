@@ -11,7 +11,7 @@ commercial space falls vacant, what it costs, and who acts by when. Three synthe
 
 | What | How |
 | --- | --- |
-| Live cockpit (Streamlit) | URL: *to be added after deployment* · locally: `streamlit run 04_app/app.py` from this folder |
+| Live cockpit (Streamlit) | https://allreal-hsg-group1.streamlit.app · locally: `streamlit run 04_app/app.py` from this folder |
 | Code | https://github.com/renatodossantosascenso/allreal-cockpit |
 | Offline cockpit | `03_cockpit/Allreal_Cockpit_Group1.html`, double-click, no install |
 | Data | `02_notebooks_and_database/Allreal.db` (SQLite) or `data.xlsx` (overview sheet first) |
