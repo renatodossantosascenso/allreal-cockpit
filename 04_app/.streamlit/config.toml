@@ -1,0 +1,12 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+
+[theme]
+primaryColor = "#1F4FD8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F5F2"
+textColor = "#14213D"
+font = "sans serif"

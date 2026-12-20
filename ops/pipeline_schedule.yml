@@ -1,0 +1,22 @@
+# Step 4 of the path to operation: a scripting engine runs the pipeline on a schedule.
+# Example as a GitHub Actions workflow (copy to .github/workflows/ in the repository).
+# Monthly close: run on the 2nd working day; any push also runs the change tests (CI).
+name: allreal-pipeline
+on:
+  schedule:
+    - cron: "0 5 2 * *"        # 05:00 UTC on the 2nd of each month, after the ERP month-end export
+  push:
+  workflow_dispatch:
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: tech_package } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install -r requirements.txt
+      - run: python -m pytest tests -q                       # change test: valid drop in, invalid drop quarantined
+      - run: cd 02_notebooks_and_database && python run_pipeline.py
+      # In production: fetch the ERP export into data/incoming before the run, and alert the data steward
+      # when intake_log.csv records a QUARANTINE decision or when the publication gate stops.

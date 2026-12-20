@@ -1,0 +1,2 @@
+# Simplest scheduler on a server or VM: run the pipeline at 05:00 on the 2nd of every month.
+0 5 2 * *  cd /opt/allreal/tech_package/02_notebooks_and_database && /opt/allreal/venv/bin/python run_pipeline.py >> /var/log/allreal_pipeline.log 2>&1

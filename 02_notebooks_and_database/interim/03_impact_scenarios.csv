@@ -1,0 +1,4 @@
+scenario,share_leaving,days_avoided,expiring_rent_12m_chf,benefit_chf_per_year,snapshot_date
+Low,0.3,30,664000.0,16372.602739726028,2026-12-31
+Base,0.4,60,664000.0,43660.27397260274,2026-12-31
+High,0.5,90,664000.0,81863.01369863014,2026-12-31

@@ -1,0 +1,6 @@
+benchmark_id,building_id,use,reference_date,market_rent_m2,funding_rate,refinancing_terms
+BM-ALL-001-RET,ALL-001,Retail,2026-11-30,420.0,0.02,Illustrative five-year fixed-rate financing
+BM-ALL-001-OFF,ALL-001,Office,2026-11-30,320.0,0.02,Illustrative five-year fixed-rate financing
+BM-ALL-002-OFF,ALL-002,Office,2026-11-30,300.0,0.02,Illustrative five-year fixed-rate financing
+BM-ALL-003-RET,ALL-003,Retail,2026-11-30,500.0,0.02,Illustrative five-year fixed-rate financing
+BM-ALL-003-OFF,ALL-003,Office,2026-11-30,350.0,0.02,Illustrative five-year fixed-rate financing

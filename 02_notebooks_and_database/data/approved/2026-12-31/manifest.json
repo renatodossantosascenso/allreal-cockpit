@@ -1,0 +1,13 @@
+{
+  "drop": "drop_2026-12-31",
+  "snapshot_date": "2026-12-31",
+  "rows": 35,
+  "files": [
+    "rent_roll.csv"
+  ],
+  "blocking": 0,
+  "warnings": 1,
+  "decision": "PASS",
+  "approved_at": "2026-12-19T21:12:34Z",
+  "approved_by": "pipeline"
+}

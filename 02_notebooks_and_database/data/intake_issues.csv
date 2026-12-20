@@ -1,0 +1,6 @@
+drop,rule_id,dimension,severity,rule,record_id,unit_id,column,value,message,owner,processed_at,decision
+drop_2026-11-30,I14,Completeness,WARN,An occupied unit has a lease area (needed for KPI 03),RR-2026-11-30-015,ALL-002.EG00.U03,agreed_area_m2,,occupied unit ALL-002.EG00.U03 has no lease area,Property manager,2026-12-19T21:12:34Z,PASS
+drop_2026-11-30,I15,Consistency,WARN,Lease area matches BIM area within 0.5 m2 (KPI 03),RR-2026-11-30-018,ALL-002.OG01.U02,agreed_area_m2,140.0,lease area 140.0 m2 of ALL-002.OG01.U02 differs from BIM area 136.0 m2,Property manager and BIM lead,2026-12-19T21:12:34Z,PASS
+drop_2026-12-31,I15,Consistency,WARN,Lease area matches BIM area within 0.5 m2 (KPI 03),RR-2026-12-31-018,ALL-002.OG01.U02,agreed_area_m2,140.0,lease area 140.0 m2 of ALL-002.OG01.U02 differs from BIM area 136.0 m2,Property manager and BIM lead,2026-12-19T21:12:34Z,PASS
+drop_2026-12-31,C01,Carry-forward,INFO,Optional file missing: last approved version is carried forward,,,,,property_financials.csv not in drop: last approved version carried forward,Data steward,2026-12-19T21:12:34Z,PASS
+drop_2026-12-31,C01,Carry-forward,INFO,Optional file missing: last approved version is carried forward,,,,,market_benchmark.csv not in drop: last approved version carried forward,Data steward,2026-12-19T21:12:34Z,PASS

@@ -1,0 +1,18 @@
+rank,priority,trigger,unit_id,building_id,use,bim_area_m2,occupancy_status,lease_end,notice_date,days_vacant,days_to_lease_end,rent_at_risk_24m_chf,action,action_deadline,asset_manager,snapshot_date
+1,A,Notice received,ALL-003.EG00.U01,ALL-003,Retail,288.0,Occupied,2027-03-31,2026-08-30,,90.0,138240.0,Market the unit now; check renewal,2027-01-31,Asset manager Geneva,2026-12-31
+2,A,Vacant,ALL-003.OG02.U02,ALL-003,Office,320.0,Vacant,,,60.0,,112000.0,"Decide: re-let as is, refurbish, convert or sell",2027-01-31,Asset manager Geneva,2026-12-31
+3,A,Lease ends ≤ 12 months,ALL-003.OG01.U02,ALL-003,Office,320.0,Occupied,2027-12-31,,,365.0,105600.0,Renewal talks or start marketing,2027-03-31,Asset manager Geneva,2026-12-31
+4,A,Lease ends ≤ 12 months,ALL-001.EG00.U03,ALL-001,Retail,225.0,Occupied,2027-09-30,,,273.0,90000.0,Renewal talks or start marketing,2027-01-31,Asset manager Zurich A,2026-12-31
+5,A,Notice received,ALL-001.OG01.U01,ALL-001,Office,225.0,Occupied,2027-03-31,2026-09-15,,90.0,67500.0,Market the unit now; check renewal,2027-01-31,Asset manager Zurich A,2026-12-31
+6,A,Lease ends ≤ 12 months,ALL-001.OG02.U01,ALL-001,Office,225.0,Occupied,2027-12-31,,,365.0,67500.0,Renewal talks or start marketing,2027-03-31,Asset manager Zurich A,2026-12-31
+7,A,Notice received,ALL-002.OG02.U01,ALL-002,Office,170.0,Occupied,2027-06-30,2026-12-10,,181.0,52700.0,Market the unit now; check renewal,2027-01-31,Asset manager Zurich B,2026-12-31
+8,A,Lease ends ≤ 12 months,ALL-002.OG01.U01,ALL-002,Office,170.0,Occupied,2027-12-31,,,365.0,51000.0,Renewal talks or start marketing,2027-03-31,Asset manager Zurich B,2026-12-31
+9,A,Vacant,ALL-002.OG03.U01,ALL-002,Office,170.0,Vacant,,,274.0,,51000.0,"Decide: re-let as is, refurbish, convert or sell",2027-01-31,Asset manager Zurich B,2026-12-31
+10,A,Lease ends ≤ 12 months,ALL-002.EG00.U01,ALL-002,Office,170.0,Occupied,2027-06-30,,,181.0,49300.0,Renewal talks or start marketing,2027-01-31,Asset manager Zurich B,2026-12-31
+11,A,Notice received,ALL-002.OG02.U02,ALL-002,Office,136.0,Occupied,2027-03-31,2026-10-20,,90.0,42160.0,Market the unit now; check renewal,2027-01-31,Asset manager Zurich B,2026-12-31
+12,A,Vacant,ALL-002.OG03.U02,ALL-002,Office,136.0,Vacant,,,183.0,,40800.0,"Decide: re-let as is, refurbish, convert or sell",2027-01-31,Asset manager Zurich B,2026-12-31
+13,B,Lease ends in 12–24 months,ALL-003.OG01.U01,ALL-003,Office,480.0,Occupied,2028-09-30,,,639.0,163200.0,Open renewal talks,2027-09-30,Asset manager Geneva,2026-12-31
+14,B,Lease ends in 12–24 months,ALL-001.OG01.U02,ALL-001,Office,225.0,Occupied,2028-06-30,,,547.0,67500.0,Open renewal talks,2027-06-30,Asset manager Zurich A,2026-12-31
+15,B,Lease ends in 12–24 months,ALL-001.OG02.U03,ALL-001,Office,225.0,Occupied,2028-12-31,,,731.0,67500.0,Open renewal talks,2027-12-31,Asset manager Zurich A,2026-12-31
+16,B,Lease ends in 12–24 months,ALL-002.EG00.U03,ALL-002,Office,170.0,Occupied,2028-03-31,,,456.0,49300.0,Open renewal talks,2027-03-31,Asset manager Zurich B,2026-12-31
+17,B,Lease ends in 12–24 months,ALL-002.OG02.U04,ALL-002,Office,136.0,Occupied,2028-12-31,,,731.0,42160.0,Open renewal talks,2027-12-31,Asset manager Zurich B,2026-12-31

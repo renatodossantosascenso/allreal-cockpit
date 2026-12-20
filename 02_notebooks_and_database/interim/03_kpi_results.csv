@@ -1,0 +1,29 @@
+snapshot_date,scope,kpi_id,value,numerator,denominator,name,unit,target,direction,status
+2026-12-31,Portfolio,K00,1257460.0,1257460.0,,"Rent at risk, 24 months",CHF/yr,,,
+2026-12-31,Portfolio,K00A,203800.0,203800.0,,Vacant rent potential,CHF/yr,,,
+2026-12-31,Portfolio,K00B,1053660.0,1053660.0,2378570.0,"Expiring rent, 24 months",CHF/yr,,,
+2026-12-31,Portfolio,K01,8.293587705352412,626.0,7548.0,Commercial vacancy rate (area),%,3.0,<=,Off target
+2026-12-31,Portfolio,K01F,7.891975201074981,203800.0,2582370.0,Financial vacancy rate,%,,,
+2026-12-31,Portfolio,K02,6.764285714285714,1420500.0,21000000.0,Cash-on-cash yield,%,3.5,>=,On target
+2026-12-31,Portfolio,K03,98.03524992776654,6786.0,6922.0,Reconciled let-area coverage,%,95.0,>=,On target
+2026-12-31,ALL-001,K00,360000.0,360000.0,,"Rent at risk, 24 months",CHF/yr,,,
+2026-12-31,ALL-001,K00A,0.0,0.0,,Vacant rent potential,CHF/yr,,,
+2026-12-31,ALL-001,K00B,360000.0,360000.0,902250.0,"Expiring rent, 24 months",CHF/yr,,,
+2026-12-31,ALL-001,K01,0.0,0.0,2700.0,Commercial vacancy rate (area),%,3.0,<=,On target
+2026-12-31,ALL-001,K01F,0.0,0.0,902250.0,Financial vacancy rate,%,,,
+2026-12-31,ALL-001,K02,8.041666666666666,482500.0,6000000.0,Cash-on-cash yield,%,3.5,>=,On target
+2026-12-31,ALL-001,K03,100.0,2700.0,2700.0,Reconciled let-area coverage,%,95.0,>=,On target
+2026-12-31,ALL-002,K00,378420.0,378420.0,,"Rent at risk, 24 months",CHF/yr,,,
+2026-12-31,ALL-002,K00A,91800.0,91800.0,,Vacant rent potential,CHF/yr,,,
+2026-12-31,ALL-002,K00B,286620.0,286620.0,652640.0,"Expiring rent, 24 months",CHF/yr,,,
+2026-12-31,ALL-002,K01,12.5,306.0,2448.0,Commercial vacancy rate (area),%,3.0,<=,Off target
+2026-12-31,ALL-002,K01F,12.331416903981516,91800.0,744440.0,Financial vacancy rate,%,,,
+2026-12-31,ALL-002,K02,7.509090909090909,413000.0,5500000.0,Cash-on-cash yield,%,3.5,>=,On target
+2026-12-31,ALL-002,K03,93.65079365079364,2006.0,2142.0,Reconciled let-area coverage,%,95.0,>=,Off target
+2026-12-31,ALL-003,K00,519040.0,519040.0,,"Rent at risk, 24 months",CHF/yr,,,
+2026-12-31,ALL-003,K00A,112000.0,112000.0,,Vacant rent potential,CHF/yr,,,
+2026-12-31,ALL-003,K00B,407040.0,407040.0,823680.0,"Expiring rent, 24 months",CHF/yr,,,
+2026-12-31,ALL-003,K01,13.333333333333334,320.0,2400.0,Commercial vacancy rate (area),%,3.0,<=,Off target
+2026-12-31,ALL-003,K01F,11.969904240766073,112000.0,935680.0,Financial vacancy rate,%,,,
+2026-12-31,ALL-003,K02,5.526315789473684,525000.0,9500000.0,Cash-on-cash yield,%,3.5,>=,On target
+2026-12-31,ALL-003,K03,100.0,2080.0,2080.0,Reconciled let-area coverage,%,95.0,>=,On target
