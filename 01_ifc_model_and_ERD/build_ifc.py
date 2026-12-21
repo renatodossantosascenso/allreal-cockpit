@@ -44,7 +44,7 @@ FIXED_GLOBALIDS = {
 
 
 def stable_guid(name: str) -> str:
-    """Deterministic GlobalId: the same room name gives the same id on every rebuild."""
+    """Deterministic GlobalId: the same name gives the same id on every rebuild (rooms, storeys, building)."""
     return FIXED_GLOBALIDS.get(name) or ifcopenshell.guid.compress(uuid.uuid5(uuid.NAMESPACE_URL, f"allreal-rec/{name}").hex)
 
 
@@ -103,6 +103,8 @@ def build(bid, spec):
     site = ifcopenshell.api.run("root.create_entity", model, ifc_class="IfcSite", name=spec["site"])
     bldg = ifcopenshell.api.run("root.create_entity", model, ifc_class="IfcBuilding", name=bid)
     bldg.LongName = spec["long_name"]
+    project.GlobalId, site.GlobalId, bldg.GlobalId = (stable_guid(f"{bid}#project"), stable_guid(f"{bid}#site"),
+                                                      stable_guid(f"{bid}#building"))
     ifcopenshell.api.run("aggregate.assign_object", model, relating_object=project, products=[site])
     ifcopenshell.api.run("aggregate.assign_object", model, relating_object=site, products=[bldg])
 
@@ -113,6 +115,7 @@ def build(bid, spec):
     for code, z, rooms in spec["storeys"]:
         st = ifcopenshell.api.run("root.create_entity", model, ifc_class="IfcBuildingStorey", name=f"{bid}.{code}")
         st.Elevation = z
+        st.GlobalId = stable_guid(f"{bid}.{code}#storey")
         ifcopenshell.api.run("aggregate.assign_object", model, relating_object=bldg, products=[st])
         for rm in rooms:
             name = f"{bid}.{code}.{rm['unit']}.{rm['room']}"
