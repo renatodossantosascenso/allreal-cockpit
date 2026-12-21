@@ -25,10 +25,17 @@ by_b = uf.groupby("building_id")[["vacant_rent_potential_chf", "expiring_rent_24
 by_b = by_b.loc[by_b.sum(axis=1).sort_values().index]
 top = (by_b.sum(axis=1)).idxmax()
 left, right = st.columns([3, 2])
-fig = go.Figure([go.Bar(y=by_b.index, x=by_b.vacant_rent_potential_chf, name="Vacant today (market rent)", orientation="h", marker_color=RED),
-                 go.Bar(y=by_b.index, x=by_b.expiring_rent_24m_chf, name="Leases ending or noticed ≤ 24 months", orientation="h", marker_color=AMBER)])
+names = T["BUILDING"].set_index("building_id").name
+ylab = [f"{b} · {names.get(b, '')}" for b in by_b.index]
+lab = lambda v: [f"CHF {x / 1000:,.0f}k" if x > 0 else "" for x in v]
+fig = go.Figure([go.Bar(y=ylab, x=by_b.vacant_rent_potential_chf, name="Vacant today (market rent)", orientation="h", marker_color=RED,
+                        text=lab(by_b.vacant_rent_potential_chf), textposition="inside", insidetextanchor="middle", textfont=dict(color="white")),
+                 go.Bar(y=ylab, x=by_b.expiring_rent_24m_chf, name="Leases ending or noticed ≤ 24 months", orientation="h", marker_color=AMBER,
+                        text=lab(by_b.expiring_rent_24m_chf), textposition="inside", insidetextanchor="middle", textfont=dict(color=NAVY))])
 fig.update_layout(barmode="stack", xaxis_title="CHF per year")
-left.plotly_chart(bar_layout(fig, f"{top} carries the most rent at risk"), width="stretch")
+fig = bar_layout(fig, f"{top} carries the most rent at risk", height=360)
+fig.update_layout(legend=dict(orientation="h", y=-0.32, yanchor="top", x=0, xanchor="left"), margin=dict(t=50, b=10))
+left.plotly_chart(fig, width="stretch")
 
 hist = T["unit_facts_history"]
 h = (hist[hist.building_id.isin(scope_buildings)].groupby("snapshot_date")

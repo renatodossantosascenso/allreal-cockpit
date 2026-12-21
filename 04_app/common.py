@@ -89,17 +89,27 @@ def scope_kpis(buildings: list[str]) -> pd.Series:
                       "K02": 100 * cf / eq, "K03": 100 * uf.reconciled_let_m2.sum() / uf.let_m2.sum()})
 
 
+# One line in plain language per KPI (added after the five-second test, 21.12.2026)
+PLAIN = {
+    "K00": "Rent lost today on empty space, plus rent on leases that end or were cancelled within 2 years.",
+    "K01": "Share of rentable office and retail space that has no tenant today.",
+    "K02": "Cash the buildings return each year per franc of own money invested.",
+    "K03": "Share of let space whose lease area matches the building model.",
+}
+
+
 def kpi_tile(col, kid, value):
     d = KDEF.loc[kid]
     if d.unit == "%":
         txt = f"{value:.2f} %"
         ok = value <= d.target if d.direction == "<=" else value >= d.target
-        sub = f"Target {d.direction} {d.target:g} % by {d.target_date[:4]} · " + ("✓ on target" if ok else "✕ off target")
+        sub = ("✓ ON TARGET" if ok else "✕ OFF TARGET") + f" · target {'≤' if d.direction == '<=' else '≥'} {d.target:g} % by {d.target_date[:4]}"
         col.metric(d["name"], txt)
-        col.markdown(f"<span class='{'badge-ok' if ok else 'badge-bad'}'>{sub}</span>", unsafe_allow_html=True)
+        col.markdown(f":{'green' if ok else 'red'}[**{sub}**]")
     else:
         col.metric(d["name"], chf(value))
-        col.markdown("<span class='small'>Overarching KPI · no target: steer it down</span>", unsafe_allow_html=True)
+        col.markdown("**OVERARCHING KPI** · steer it down")
+    col.caption(PLAIN.get(kid, ""))
     with col.popover("Formula and source"):
         st.markdown(f"**{d['name']}** ({kid})\n\n*Question:* {d.question}\n\n*Formula:* {d.formula}\n\n"
                     f"*Data:* {d.data_points}\n\n*Decision:* {d.decision} · *Decider:* {d.decider} · *Rhythm:* {d.rhythm}\n\n"

@@ -31,3 +31,26 @@ after seeing it for five seconds?
 
 Pass mark we set ourselves: at least 4 of 5 correct on each question. Report the result in the deck, and one
 change the test caused (or say that it caused none).
+
+## Result (run by Renato on 20–21.12.2026, live overview, role Head of Real Estate)
+
+Four testers outside the group (friends, no real estate background required). Scored from Renato's notes; Q3 was
+not asked, so it is not scored. Below our own pass mark of 5 testers.
+
+| Tester | Q1 topic | Q2 number that needs attention | Q3 next click | Target recalled | What they remembered |
+| --- | --- | --- | --- | --- | --- |
+| 1 | ✓ rent at risk | ✓ CHF 1.26m | not asked | no | Title, CHF 1.26m, bar chart, "6.x %" |
+| 2 | ✓ title | partly: vacancy fell Nov → Dec, no figure | not asked | no | Did not know how large ALL-003's vacant part was; wanted numbers on the bars |
+| 3 | ✓ rent at risk | ✓ CHF 1.26m | not asked | no | All four figures, but not what they mean (marketing background, terms like vacancy unfamiliar) |
+| 4 | ✓ title | partly: 12 units need action, first by January 2027 | not asked | no | Zurich and Geneva; unsure why Zurich appeared twice |
+| **Correct** | **4/4** | **2/4 (+2 partly)** | – | **0/4** | |
+
+## What the test changed
+
+| Finding | Change | Status |
+| --- | --- | --- |
+| Bar segments had no values (tester 2) | CHF labels inside every bar segment | Implemented 21.12.2026 |
+| "Zurich twice" was unclear (tester 4) | Building name next to every ID on the chart axis | Implemented 21.12.2026 |
+| Figures remembered without their meaning (tester 3) | One plain-language line under each KPI | Implemented 21.12.2026 |
+| No tester recalled a target (0/4) | Target status as a bold coloured line: ✕ OFF TARGET / ✓ ON TARGET · target ≤ 3 % by 2028 | Implemented 21.12.2026 |
+| Q3 not asked; only 4 testers, none an asset manager | Re-test with at least 5 people incl. asset managers, all three questions | Next step |
