@@ -3,6 +3,8 @@
 Data-Driven Real Estate (HSG, course 7,599) · Alar Jost / Michal Rontsinsky
 Renato dos Santos Ascenso · Alec Hans · Charlotte Stanoytchev · Julius Vierling
 
+Built with AI support (Claude); see the AI reflection in the complete deck, pp. 44–46.
+
 A decision system for one role (the asset manager) and one number (rent at risk within 24 months): which
 commercial space falls vacant, what it costs, and who acts by when. Three synthetic buildings, 68 IFC rooms,
 35 rental units, two approved monthly rent-roll snapshots.
